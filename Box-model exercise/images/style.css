@@ -1,0 +1,36 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.card-container{
+border: 2px solid black;
+width: fit-content;
+height: max-content;
+text-align: center;
+margin: auto;
+
+}
+
+img{
+    width: 200px;
+}
+.name{
+    font-size: 20px;
+    padding:0px 10px
+}
+.tittle{
+    font-size: 14px;
+    color: gray
+}
+.company{
+    font-size: 18px;
+    color: green;
+}
+button{
+    margin-top: 30px;
+    color: white;
+    background-color: black;
+    width: 260px;
+    padding: 10px 0px;
+    border: 0px;
+}
